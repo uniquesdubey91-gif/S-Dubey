@@ -1,0 +1,5 @@
+{
+  "name": "Current Affairs Explainer",
+  "description": "Generate bilingual (Hindi & English) explanations for current affairs MCQs.",
+  "requestFramePermissions": []
+}
